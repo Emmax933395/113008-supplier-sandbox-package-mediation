@@ -1,0 +1,37 @@
+[
+  {
+    "id": "job-a",
+    "package": "pkg-a",
+    "zones": [
+      "east"
+    ],
+    "allow": [
+      "inspect",
+      "set-cal-mode"
+    ],
+    "window": [
+      35,
+      67
+    ]
+  },
+  {
+    "id": "job-b",
+    "package": "pkg-b",
+    "zones": [
+      "west"
+    ],
+    "allow": [
+      "inspect"
+    ],
+    "window": [
+      39,
+      65
+    ]
+  },
+  {
+    "id": "urgency",
+    "zone": "east",
+    "at": 49,
+    "mode": "production-priority"
+  }
+]

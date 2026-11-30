@@ -1,0 +1,30 @@
+[
+  {
+    "id": "eq-e",
+    "zone": "east",
+    "kind": "tester",
+    "revision": "v3",
+    "cal_mode": "normal"
+  },
+  {
+    "id": "eq-w",
+    "zone": "west",
+    "kind": "tester",
+    "revision": "v6",
+    "cal_mode": "normal"
+  },
+  {
+    "id": "change-e",
+    "device": "eq-e",
+    "revision": "v5",
+    "owner": "job-c",
+    "at": 53
+  },
+  {
+    "id": "prior",
+    "device": "eq-w",
+    "owner": "job-old",
+    "revision": "v4",
+    "completed_at": 32
+  }
+]

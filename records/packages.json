@@ -1,0 +1,19 @@
+[
+  {
+    "id": "pkg-a",
+    "issuer": "vendor-a",
+    "device_class": "tester",
+    "declares": [
+      "inspect",
+      "set-cal-mode"
+    ]
+  },
+  {
+    "id": "pkg-b",
+    "issuer": "vendor-b",
+    "device_class": "tester",
+    "declares": [
+      "inspect"
+    ]
+  }
+]
